@@ -78,3 +78,6 @@ We followed a **microservices architecture**, separating key domains:
 - - API Gateway (optional) routes requests to appropriate services.
 - Interactive map connects to the Station Service to visualize available locations.
 
+
+### ER Diagram of Park and Charge Platform
+![Park and Charge Platform ER Model](https://github.com/user-attachments/assets/a9d59b75-8229-4365-a2ef-8a00cb32abd8)
