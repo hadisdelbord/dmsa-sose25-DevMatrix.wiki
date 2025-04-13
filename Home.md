@@ -81,4 +81,5 @@ We followed a **microservices architecture**, separating key domains:
 
 # ER Diagram of Park and Charge Platform
 
-![Park and Charge Platform ER Model](https://github.com/user-attachments/assets/a9d59b75-8229-4365-a2ef-8a00cb32abd8)
+![Park and Charge ER Model](https://github.com/user-attachments/assets/26479304-ae02-4c5b-be35-c7cf2159b6a6)
+
