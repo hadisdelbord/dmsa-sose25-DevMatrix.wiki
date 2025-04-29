@@ -34,11 +34,10 @@ We used **Domain-Driven Design (DDD)** principles to structure the platform into
 
 #### Entity Highlights
 - `User`: {userId, name, email, passwordHash, role}
-- `ChargingStation`: {stationId, ownerId, location, status}
-- `AvailabilitySlot`: {slotId, stationId, startTime, endTime, price, is_booked}
-- `Booking`: {bookingId, stationId, userId, timeSlot, status}
-- `Statistic`: {stat_id, station_id, total_booking, total_revenue, period_start, period_end}
-
+- `ChargingStation`: {stationId, userId, addressId, activity_status, power_output}
+- `Offer_Slot`: {offerId, stationId, slot_time, date, price_per_slot, is_available}
+- `Booking`: {bookingId, stationId, userId, offerId, booking_status}
+- `Address`: {addressId, street, city, postal_code, country, latitude, longitude}
 ## Architecture Design
 
 ### Microservice Design
@@ -52,9 +51,9 @@ We followed a **microservices architecture**, separating key domains:
 
 ### Diagrams
 
-- **Component Diagram**: Services communicate via REST APIs.
-- **Class Diagram**: Detailed UML for domain entities.
-- **Deployment Diagram**: Services run natively without Docker, using local Spring Boot configurations.
+- **Entity Relationship Diagram**:
+
+![Park and Charge ER_Final](https://github.com/user-attachments/assets/9a67f1b4-a1aa-4be3-955a-c7f5fd54e019)
 
 ## Implementation
 
@@ -77,9 +76,4 @@ We followed a **microservices architecture**, separating key domains:
 - **H2** is used per service (database-per-service pattern).
 - - API Gateway (optional) routes requests to appropriate services.
 - Interactive map connects to the Station Service to visualize available locations.
-
-
-# ER Diagram of Park and Charge Platform
-
-![Park and Charge ER Model](https://github.com/user-attachments/assets/26479304-ae02-4c5b-be35-c7cf2159b6a6)
 
