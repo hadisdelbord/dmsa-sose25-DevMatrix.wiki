@@ -36,7 +36,7 @@ We used **Domain-Driven Design (DDD)** principles to structure the platform into
 - `User`: {userId, name, email, passwordHash, role}
 - `ChargingStation`: {stationId, userId, addressId, activity_status, power_output}
 - `Offer_Slot`: {offerId, stationId, slot_time, date, price_per_slot, is_available}
-- `Booking`: {bookingId, stationId, userId, offerId, booking_status}
+- `Booking`: {bookingId, userId, offerId, booking_status}
 - `Address`: {addressId, street, city, postal_code, country, latitude, longitude}
 ## Architecture Design
 
@@ -53,8 +53,7 @@ We followed a **microservices architecture**, separating key domains:
 
 - **Entity Relationship Diagram**:
 
-![Park and Charge ER_Final](https://github.com/user-attachments/assets/9a67f1b4-a1aa-4be3-955a-c7f5fd54e019)
-
+![Park and Charge ER](https://github.com/user-attachments/assets/879b80b8-23b7-44e8-a3d7-3c299fa2e199)
 ## Implementation
 
 ### Technologies
