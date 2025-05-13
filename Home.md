@@ -59,6 +59,16 @@ We followed a **microservices architecture**, separating key domains:
 
 ![Park   Charge - context map (1)](https://github.com/user-attachments/assets/02e5d7d9-6e61-4a12-b466-8af19f197089)
 
+- **Tactical Design: UML model of each bounded context**:
+
+![Setara tactical design](https://github.com/user-attachments/assets/98361b12-3610-4444-974b-7b7c90cfcafd)
+![user_management_tactical_design drawio](https://github.com/user-attachments/assets/da555b99-8802-4924-af60-2f7f07c82bac)
+<img width="1088" alt="BoundedContex_Statistics" src="https://github.com/user-attachments/assets/40b2184e-bba2-459e-a27c-3844efee377d" />
+<img width="544" alt="Hadis Tactical design" src="https://github.com/user-attachments/assets/f01ab247-baaf-4742-84a2-ada3f422539a" />
+<img width="452" alt="Hafiz Tactical design" src="https://github.com/user-attachments/assets/9909b69c-948b-4b62-90c3-86568c24fc4e" />
+
+
+
 ## Implementation
 
 ### Responsibilities
