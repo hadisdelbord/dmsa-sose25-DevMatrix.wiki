@@ -30,14 +30,16 @@ We used **Domain-Driven Design (DDD)** principles to structure the platform into
 - **ChargingStation**: A physical station that can be registered and made available.
 - **AvailabilitySlot**: Represents offered time intervals with pricing.
 - **Booking**: Represents a confirmed booking, linked to a user and a charging station.
+- **Payment**: Represents the payment system for booking a charging station.
 - **Statistics**: Aggregated booking data for reporting.
 
 #### Entity Highlights
-- `User`: {userId, name, email, passwordHash, role}
-- `ChargingStation`: {stationId, userId, addressId, activity_status, power_output}
-- `Offer_Slot`: {offerId, stationId, slot_time, date, price_per_slot, is_available}
-- `Booking`: {bookingId, userId, offerId, booking_status}
-- `Address`: {addressId, street, city, postal_code, country, latitude, longitude}
+- `User`: {user_id, name, email, passwordHash, role}
+- `ChargingStation`: {station_id, user_id, address_id, activity_status, power_output}
+- `Offer_Slot`: {offer_id, station_id, slot_time, date, price_per_slot, is_available}
+- `Booking`: {booking_id, user_id, offer_id, booking_status}
+- `Payment`: {payment_id, booking_id, payment_amount, payment_date, payment_method}
+- `Address`: {address_id, street, city, postal_code, country, latitude, longitude}
 ## Architecture Design
 
 ### Microservice Design
@@ -47,7 +49,8 @@ We followed a **microservices architecture**, separating key domains:
 - **Station Service**: Handles charging station data and availability.
 - **Booking Service**: Manages search, booking, and cancellations.
 - **Statistics Service**: Collects and presents usage data.
-- **Map Service** (optional): Displays locations via a third-party API.
+- **Payment Service**: Stores the payment data.
+- **Map Service** : Displays locations via a third-party API.
 
 ### Diagrams
 
