@@ -65,7 +65,7 @@ We followed a **microservices architecture**, separating key domains:
 ![user_management_tactical_design drawio](https://github.com/user-attachments/assets/da555b99-8802-4924-af60-2f7f07c82bac)
 <img width="1088" alt="BoundedContex_Statistics" src="https://github.com/user-attachments/assets/40b2184e-bba2-459e-a27c-3844efee377d" />
 <img width="544" alt="Hadis Tactical design" src="https://github.com/user-attachments/assets/f01ab247-baaf-4742-84a2-ada3f422539a" />
-<img width="452" alt="Hafiz Tactical design" src="https://github.com/user-attachments/assets/9909b69c-948b-4b62-90c3-86568c24fc4e" />
+<img width="481" alt="Hafiz Tactical design" src="https://github.com/user-attachments/assets/a6454b83-e9e8-40fc-a989-78078ebe7471" />
 ![samana tactical design](https://github.com/user-attachments/assets/a2bfb423-a807-471a-bec8-3bfb3847403b)
 
 
