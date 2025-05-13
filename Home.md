@@ -63,8 +63,8 @@ We followed a **microservices architecture**, separating key domains:
 
 ### Responsibilities
 
-Station Management Microervice: Nafiseh askari (7219308)
-Booking Microservice: Hafizullah Rezaie (7221772)
+- **Station Management Microervice: Nafiseh askari (7219308)**
+- **Booking Microservice: Hafizullah Rezaie (7221772)**
 User Management Microservice: Vida Bahrami (7221533)
 Map Microservice: Hadis Delbord (7222043)
 Statistics Microservice: Amir Hossein Pakdel (7221789)
