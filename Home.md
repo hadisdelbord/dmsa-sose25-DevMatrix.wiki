@@ -53,7 +53,7 @@ We followed a **microservices architecture**, separating key domains:
 
 - **Entity Relationship Diagram**:
 
-![Park and Charge ER](https://github.com/user-attachments/assets/879b80b8-23b7-44e8-a3d7-3c299fa2e199)
+![Park and Charge ER](https://github.com/user-attachments/assets/82dcae4b-48c4-49ba-a939-3699e4bc3cdf)
 
 - **Bounded Context & Context Map**:
 
