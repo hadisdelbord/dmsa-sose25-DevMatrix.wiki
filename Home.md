@@ -76,8 +76,9 @@ We followed a **microservices architecture**, separating key domains:
 - - API Gateway (optional) routes requests to appropriate services.
 - Interactive map connects to the Station Service to visualize available locations.
 
-## Bounded Context & Context Map
+## Bounded
+![Park   Charge - context map (1)](https://github.com/user-attachments/assets/02e5d7d9-6e61-4a12-b466-8af19f197089)
+ Context & Context Map
 
-![Park and Charge ER]()
 
 
