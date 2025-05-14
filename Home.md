@@ -74,11 +74,11 @@ We followed a **microservices architecture**, separating key domains:
 
 - **Tactical Design: Domain Storytelling**:
 
-- <img width="626" alt="station owner story" src="https://github.com/user-attachments/assets/25de89ee-f311-477f-a5c7-e9d4d4e9baf4" />
+<img width="626" alt="station owner story" src="https://github.com/user-attachments/assets/25de89ee-f311-477f-a5c7-e9d4d4e9baf4" />
 
-- <img width="572" alt="driver story" src="https://github.com/user-attachments/assets/1ade6162-1caf-4a3b-afd4-5093d9364187" />
+<img width="572" alt="driver story" src="https://github.com/user-attachments/assets/1ade6162-1caf-4a3b-afd4-5093d9364187" />
 
-- <img width="596" alt="booking cancellation story" src="https://github.com/user-attachments/assets/25eb71d2-2d48-4794-94b1-be5b8effceb3" />
+<img width="596" alt="booking cancellation story" src="https://github.com/user-attachments/assets/25eb71d2-2d48-4794-94b1-be5b8effceb3" />
 
 
 
