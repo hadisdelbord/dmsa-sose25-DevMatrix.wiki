@@ -67,7 +67,7 @@ We followed a **microservices architecture**, separating key domains:
 ![Setara tactical design](https://github.com/user-attachments/assets/98361b12-3610-4444-974b-7b7c90cfcafd)
 ![user_management_tactical_design](https://github.com/user-attachments/assets/3c4985ef-448b-4cca-90f8-aed76f80182f)
 <img width="544" alt="Hadis Tactical design" src="https://github.com/user-attachments/assets/f01ab247-baaf-4742-84a2-ada3f422539a" />
-<img width="481" alt="Hafiz Tactical design" src="https://github.com/user-attachments/assets/a6454b83-e9e8-40fc-a989-78078ebe7471" />
+<img width="460" alt="Hafiz Tactical design" src="https://github.com/user-attachments/assets/f5398d93-a2cf-44e9-893a-f4bcf3fa7fda" />
 ![samana tactical design](https://github.com/user-attachments/assets/a2bfb423-a807-471a-bec8-3bfb3847403b)
 <img width="901" alt="BoundedContex_Statistics drawio_1" src="https://github.com/user-attachments/assets/7b97ffee-7657-486b-b056-8fbc772e5aef" />
 
