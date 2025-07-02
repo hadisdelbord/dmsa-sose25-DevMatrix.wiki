@@ -118,5 +118,5 @@ We followed a **microservices architecture**, separating key domains:
 - Each service uses an independent **H2** database (database-per-service pattern).
 - **Config Server** manages centralized configuration for all microservices.
 - **Eureka Server** provides service discovery and registration.
-- (Optional) API Gateway routes external requests to the appropriate services.
+- **API Gateway** routes external requests to the appropriate microservices.
 - Interactive map on frontend connects to the Station Service to visualize available charging station locations in real-time.
