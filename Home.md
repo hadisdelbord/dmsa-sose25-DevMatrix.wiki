@@ -99,25 +99,24 @@ We followed a **microservices architecture**, separating key domains:
 
 ### Technologies
 
-| Technology     | Purpose                                                                 |
-|----------------|-------------------------------------------------------------------------|
-| Java + Spring Boot | Core language and framework for microservice development           |
-| H2 Database     | In-memory database for fast and lightweight development                |
-| Vue.js         | Frontend framework for building reactive user interfaces                |
-| REST APIs      | Communication between services                                          |
-| Leaflet.js / Mapbox | Interactive map for station display                                |
-| Spring Security| Authentication and role-based authorization                             |
-| Maven          | Project build and dependency management                                 |
+| Technology           | Purpose                                                                                     |
+|---------------------|---------------------------------------------------------------------------------------------|
+| Java 21 + Spring Boot| Core language and framework for microservice development                                   |
+| H2 Database          | In-memory database for fast and lightweight development                                    |
+| Vue.js               | Frontend framework for building reactive user interfaces                                   |
+| REST APIs            | Communication between microservices and frontend                                          |
+| Leaflet.js / Mapbox  | Interactive map for displaying charging stations                                          |
+| Spring Security      | Authentication and role-based authorization, including JWT support                         |
+| Maven                | Project build and dependency management                                                   |
+| Config Server        | Centralized configuration management                                                      |
+| Eureka Server        | Service discovery for microservices                                                       |
 
 ### Solution Architecture
 
 - All services are implemented as **Spring Boot** applications.
 - Services expose **REST APIs** for inter-service and frontend communication.
-- **H2** is used per service (database-per-service pattern).
-- - API Gateway (optional) routes requests to appropriate services.
-- Interactive map connects to the Station Service to visualize available locations.
-
-
-
-
-
+- Each service uses an independent **H2** database (database-per-service pattern).
+- **Config Server** manages centralized configuration for all microservices.
+- **Eureka Server** provides service discovery and registration.
+- (Optional) API Gateway routes external requests to the appropriate services.
+- Interactive map on frontend connects to the Station Service to visualize available charging station locations in real-time.
