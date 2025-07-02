@@ -5,7 +5,9 @@ Welcome to the dmsa-sose25-DevMatrix wiki!
 ## Summary
 
 The *Park and Charge Platform* is a smart city mobility solution designed for electric vehicle (EV) users and private charging station owners. It allows owners to offer their stations for specific time slots and prices, while EV drivers can search, book, and pay for available stations. The system ensures real-time availability management and includes a statistical dashboard for usage insights.  
-**Patterns and technologies used**: Microservice architecture, Domain-Driven Design (DDD), Spring Boot (Java), REST APIs, H2, Map integration (e.g., Leaflet).
+
+**Patterns and technologies used**: Microservice architecture, Domain-Driven Design (DDD), Spring Boot (Java), REST APIs, H2 Database, Vue.js frontend, JWT authentication, Map integration (e.g., Leaflet).
+
 
 ## Functionality
 
