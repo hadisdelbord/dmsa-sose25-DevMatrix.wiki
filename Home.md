@@ -65,6 +65,7 @@ We followed a **microservices architecture**, separating key domains:
 - **Bounded Context & Context Map**:
 
 ![Park   Charge - context map (1)](https://github.com/user-attachments/assets/e8a11f91-4018-4703-911d-0a59e31f349c)
+Station management will get data from MapService, so, stationmanagementService will have ACL Layer and MapService has OHS .
 
 - **Tactical Design: UML model of each bounded context**:
 
