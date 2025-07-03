@@ -64,7 +64,7 @@ We followed a **microservices architecture**, separating key domains:
 
 - **Bounded Context & Context Map**:
 
-![Park   Charge - context map (1)](https://github.com/user-attachments/assets/02e5d7d9-6e61-4a12-b466-8af19f197089)
+![Park   Charge - context map (1)](https://github.com/user-attachments/assets/e8a11f91-4018-4703-911d-0a59e31f349c)
 
 - **Tactical Design: UML model of each bounded context**:
 
