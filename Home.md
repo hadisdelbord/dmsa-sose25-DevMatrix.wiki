@@ -66,7 +66,8 @@ We followed a **microservices architecture**, separating key domains:
 
 - **Tactical Design: UML model of each bounded context**:
 
-![Setara tactical design](https://github.com/user-attachments/assets/98361b12-3610-4444-974b-7b7c90cfcafd)
+
+![Setara tactical design](https://github.com/user-attachments/assets/400af7ba-6abc-4902-b404-80235ae8aa64)
 ![user_management_tactical_design](https://github.com/user-attachments/assets/3c4985ef-448b-4cca-90f8-aed76f80182f)
 <img width="544" alt="Hadis Tactical design" src="https://github.com/user-attachments/assets/f01ab247-baaf-4742-84a2-ada3f422539a" />
 <img width="460" alt="Hafiz Tactical design" src="https://github.com/user-attachments/assets/f5398d93-a2cf-44e9-893a-f4bcf3fa7fda" />
