@@ -70,9 +70,8 @@ We followed a **microservices architecture**, separating key domains:
 ![user_management_tactical_design](https://github.com/user-attachments/assets/3c4985ef-448b-4cca-90f8-aed76f80182f)
 <img width="544" alt="Hadis Tactical design" src="https://github.com/user-attachments/assets/f01ab247-baaf-4742-84a2-ada3f422539a" />
 <img width="460" alt="Hafiz Tactical design" src="https://github.com/user-attachments/assets/f5398d93-a2cf-44e9-893a-f4bcf3fa7fda" />
-![samana tactical design](https://github.com/user-attachments/assets/a2bfb423-a807-471a-bec8-3bfb3847403b)
 <img width="910" alt="BoundedContex_Statistics" src="https://github.com/user-attachments/assets/e2b14504-202e-47cb-a06f-55c11f52194c" />
-
+![Payment Tactical Design](https://github.com/user-attachments/assets/3922ed70-6886-4cc1-84a0-c14cbea12a62)
 
 
 - **Tactical Design: Domain Storytelling**:
